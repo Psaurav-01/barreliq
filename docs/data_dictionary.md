@@ -73,6 +73,20 @@ Saved curve points with quality and source, saved daily values with the model ve
 | `data/assumptions/limits.csv`, `counterparties.csv` | risk limits, credit limits and default chances | invented |
 | `data/assumptions/delivery_terms.csv` | loss allowance of the cargo | invented |
 
+## Web page file
+
+`site/desk.json`, written by `scripts/build_site.py`. Lists inside it have no column names, to keep the file small.
+
+| Part | Content, in order |
+|---|---|
+| days[].day, total, bank, margin | the evening, the result so far, the bank balance, and the part of it from futures margin |
+| days[].deals | trade, status, company, type, side, product, place, quantity, unit, month, value, price quality |
+| days[].positions | product, futures month, net barrels |
+| days[].problems | trade, problem, detail |
+| days[].invoices | invoice, trade, kind, due date, invoiced, bank, open, status |
+| days[].risk, pnl | VaR and expected shortfall, and P&L by cause since 8 March. Only until 5 April 2024 |
+| limits, cargo, refinery | the saved tables of stages 4 and 5 |
+
 ## Quality flags
 
 EXCHANGE, STALE, DERIVED, EXTRAPOLATED, ASSUMPTION and NOT NEEDED (the price is already fixed). See [the architecture note](architecture.md).

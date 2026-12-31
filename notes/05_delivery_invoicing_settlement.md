@@ -355,6 +355,23 @@ Run `streamlit run app.py`. **Streamlit** is a Python library that turns a scrip
 
 Move the date slider and the whole system goes back to what it knew that evening. This is called an **as-of** view. It works because nothing was ever overwritten (Lesson 1). Try 13 May: the wrong invoice for the cargo is waiting on the worklist.
 
+### The web page
+
+The dashboard above needs Python on your computer. Most visitors will not install it. So the main results are also on a [web page](https://psaurav-01.github.io/Crack-spread-monitor/desk.html), beside the crack spread monitor.
+
+It works in two steps:
+
+1. **Python calculates.** `scripts/build_site.py` runs the desk from March to July and saves the answer for each of the 83 evenings in a text file, `desk.json`. **JSON** is a plain text format for data that every programming language can read.
+2. **The browser displays.** `desk.html` reads that file and draws the tables and charts. **HTML** describes what is on a page, and **JavaScript** is the language a browser runs, here to react when you move the slider.
+
+A page like this is called **static**: the server only hands over files and calculates nothing. It is free to host on GitHub Pages, and there is no program running that could stop. The price is that a visitor can't enter a deal or change a
+model input. For that you need the Python version.
+
+The two pages have different clocks. **Live margins** shows the latest close and refreshes every trading day. **Trading desk** is a replay of 2024. Say this first when you show it, because mixing the dates is the easiest way to confuse the
+listener.
+
+Move the slider to 5 April. The one-day 99% VaR is $450,886, above the desk's $300,000 limit. The limits table shows 95% used, because it is for 8 March. A limit report is only true for its date.
+
 ## 21. Exceptions and interview traps
 
 1. **"Delivered means settled."** No. Delivered, priced, invoiced and paid are four separate facts.
@@ -413,7 +430,8 @@ Move the date slider and the whole system goes back to what it knew that evening
 | The run from March to July | `src/barreliq/replay.py` |
 | Value of a delivered, unpaid trade | `src/barreliq/valuation.py`, function `legs` |
 | Tables and locks | `src/barreliq/schema.sql` |
-| Tests | `tests/test_stage5.py`, `tests/test_app.py` |
+| The web page and its data | `site/desk.html`, `scripts/build_site.py` |
+| Tests | `tests/test_stage5.py`, `tests/test_app.py`, `tests/test_site.py` |
 
 `python scripts/run_settlement.py` prints every table in this lesson.
 

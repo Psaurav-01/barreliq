@@ -18,7 +18,10 @@ flowchart TB
         ref[refinery.py<br/>margin hedge study]
         settle[settlement.py<br/>delivery, invoice, cash, reconciliation]
     end
-    app[app.py<br/>Streamlit dashboard]
+    app[app.py<br/>Streamlit dashboard, local]
+    site[build_site.py<br/>site/desk.json]
+    web[desk.html<br/>Trading desk web page]
+    mon[Crack spread monitor<br/>Live margins web page]
 
     raw --> market
     ass --> market
@@ -35,9 +38,23 @@ flowchart TB
     limits --> app
     ref --> app
     settle --> app
+    risk --> site
+    limits --> site
+    ref --> site
+    settle --> site
+    site --> web
+    web <-->|page links| mon
 ```
 
 `seed.py` holds the first 13 deals. `replay.py` runs the desk from 8 March to 8 July 2024 through the same functions a user would call.
+
+## Two ways to see it
+
+`app.py` runs the full system on your own computer. `scripts/build_site.py` runs the same functions once, saves the answer for each evening in `site/desk.json`, and `site/desk.html` displays it. A browser can't run the Python code, and
+the desk's dates are in the past, so nothing has to be calculated again when someone opens the page.
+
+The web page is published from the crack spread monitor's repository, next to its own page. `site/desk.html` and `site/desk.json` are the originals. After a change here, run `build_site.py` and copy both files to `docs/` there. The two
+pages share an address and a menu but no data: the monitor refreshes every trading day, and the desk is a replay of March to July 2024.
 
 ## Four decisions
 

@@ -101,8 +101,8 @@ The total cost is 100,000 × 78.50 = $7,850,000. The deal was made on 1 March an
 months the desk is long 100,000 barrels, although it has received nothing yet. **The risk starts when the deal is
 agreed, not when the oil arrives.** This is why trades must be recorded immediately.
 
-You have seen the operational side of this at HPCL, with inventory, dispatch and coordination with the refinery. What
-trading adds is the question "what is this commitment worth today, and what happens to us if the price moves?"
+Inventory, dispatch and coordination with the refinery are the operational side of the same deal. What trading
+adds is the question "what is this commitment worth today, and what happens to us if the price moves?"
 
 ---
 

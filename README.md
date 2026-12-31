@@ -5,7 +5,9 @@ invoices and cash.
 
 The companies and deals are invented. The futures, spot prices and interest rates are real. It is a learning project and not a production system.
 
-![Dashboard overview](docs/screenshots/overview.png)
+**Open it in a browser:** [Trading desk](https://psaurav-01.github.io/Crack-spread-monitor/desk.html). It shares one site with my [crack spread monitor](https://psaurav-01.github.io/Crack-spread-monitor/), which follows today's refining margins.
+
+![Trading desk page](docs/screenshots/site.png)
 
 ## What it shows
 
@@ -31,7 +33,7 @@ pip install -r requirements.txt
 streamlit run app.py
 ```
 
-The dashboard has nine pages, a date slider that shows any evening as it was known then, filters by book and commodity, and a CSV download for each table.
+The web page needs no installation and shows the main results. This local dashboard goes deeper. It has nine pages, a date slider that shows any evening as it was known then, filters by book and commodity, and a CSV download for each table.
 
 | Script | What it prints and saves |
 |---|---|
@@ -40,7 +42,8 @@ The dashboard has nine pages, a date slider that shows any evening as it was kno
 | `python scripts/run_risk_pnl.py` | exposure, hedge, daily P&L explain |
 | `python scripts/run_risk_limits.py` | VaR, stress, limits, credit, refinery hedge |
 | `python scripts/run_settlement.py` | deliveries, invoices, cash, reconciliation |
-| `python -m pytest` | 143 tests |
+| `python scripts/build_site.py` | `site/desk.json`, the data behind the web page |
+| `python -m pytest` | 148 tests |
 
 ## How it is built
 
