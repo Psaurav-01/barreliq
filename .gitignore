@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+*.db
+
+# private interview preparation, never published
+interview_prep/

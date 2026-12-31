@@ -1,0 +1,7 @@
+trade_id,problem,detail,first,last,days
+T011,UNCONFIRMED,no confirmation from the counterparty,2024-03-08,2024-03-11,2
+T007,DELIVERY MOVED,2024-04-11 to 2024-04-18: barge held up by weather,2024-04-12,2024-04-17,4
+T003,DELIVERY MOVED,2024-05-06 to 2024-05-09: berth occupied,2024-05-06,2024-05-08,3
+T003,INVOICE DISPUTED,"NST-88: quantity 512,000 against our 510,960 BBL; price 89.8300 against our 89.5620",2024-05-10,2024-05-13,2
+T007,PAID SHORT,"BQ-104: 25.00 open, due 2024-05-20",2024-05-20,2024-05-20,1
+T021,OVERDUE,"BQ-105: 2,649,150.00 open, due 2024-05-20",2024-05-21,2024-05-21,1

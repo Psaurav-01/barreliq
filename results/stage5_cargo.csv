@@ -1,0 +1,8 @@
+cargo,usd
+Without any hedge,-2558768.0
+Futures hedge,1476000.0
+Result with the hedge,-1082768.0
+  of which: June to July price step,-765000.0
+  of which: oil paid for but not received,-217549.0
+"  of which: premium paid 1.20, earned 1.10",-51096.0
+  of which: barrels above the hedge,-49123.0

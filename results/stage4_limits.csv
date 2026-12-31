@@ -1,0 +1,16 @@
+limit_id,description,unit,limit,as_of,value,used_pct,status
+VAR99_DESK,"One-day 99% VaR, whole desk",USD,300000.0,2024-03-08,283579.2,94.5,WARNING
+VAR99_CRUDE,"One-day 99% VaR, crude book",USD,200000.0,2024-03-08,144380.2,72.2,OK
+VAR99_PRODUCTS,"One-day 99% VaR, products book",USD,300000.0,2024-03-08,265580.0,88.5,WARNING
+STRESS_WORST,Largest loss in any stress test,USD,1000000.0,2024-03-08,-653100.9,65.3,OK
+NET_WTI,"Net WTI flat price position, all months",BBL,300000.0,2024-03-08,-80000.0,26.7,OK
+NET_BRENT,"Net Brent flat price position, all months",BBL,300000.0,2024-03-08,50000.0,16.7,OK
+NET_RBOB,"Net gasoline flat price position, all months",BBL,150000.0,2024-03-08,0.0,0.0,OK
+NET_ULSD,"Net diesel flat price position, all months",BBL,150000.0,2024-03-08,25000.0,16.7,OK
+ONE_MONTH,Largest net position in one contract month,BBL,100000.0,2024-03-08,50000.0,50.0,OK
+LOCATION,Largest position in one location premium,BBL,400000.0,2024-03-08,500000.0,125.0,BREACH
+CREDIT_BAYOU_REFINING,"Peak 95% future exposure, Bayou Refining",USD,5000000.0,2024-03-08,4797129.4,95.9,WARNING
+CREDIT_HARBOR_FUELS,"Peak 95% future exposure, Harbor Fuels",USD,5000000.0,2024-03-08,5667492.1,113.3,BREACH
+CREDIT_NORTH_SEA_TRADING,"Peak 95% future exposure, North Sea Trading",USD,10000000.0,2024-03-08,9622614.4,96.2,WARNING
+CREDIT_PRAIRIE_PRODUCERS,"Peak 95% future exposure, Prairie Producers",USD,3000000.0,2024-03-08,2707594.3,90.3,WARNING
+CREDIT_UNION_BANK,"Peak 95% future exposure, Union Bank",USD,2000000.0,2024-03-08,680313.5,34.0,OK

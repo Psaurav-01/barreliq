@@ -1,0 +1,11 @@
+limit_id,description,unit,limit
+VAR99_DESK,"One-day 99% VaR, whole desk",USD,300000
+VAR99_CRUDE,"One-day 99% VaR, crude book",USD,200000
+VAR99_PRODUCTS,"One-day 99% VaR, products book",USD,300000
+STRESS_WORST,"Largest loss in any stress test",USD,1000000
+NET_WTI,"Net WTI flat price position, all months",BBL,300000
+NET_BRENT,"Net Brent flat price position, all months",BBL,300000
+NET_RBOB,"Net gasoline flat price position, all months",BBL,150000
+NET_ULSD,"Net diesel flat price position, all months",BBL,150000
+ONE_MONTH,"Largest net position in one contract month",BBL,100000
+LOCATION,"Largest position in one location premium",BBL,400000

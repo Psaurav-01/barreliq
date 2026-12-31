@@ -1,0 +1,139 @@
+{
+  "fetched_utc": "2026-12-30T22:48:02+00:00",
+  "eia_futures": {
+    "WTI_1": {
+      "code": "RCLC1",
+      "first": "2006-01-03",
+      "last": "2024-04-05",
+      "rows": 4575
+    },
+    "RBOB_1": {
+      "code": "EER_EPMRR_PE1_Y35NY_DPG",
+      "first": "2006-01-03",
+      "last": "2024-04-05",
+      "rows": 4549
+    },
+    "ULSD_1": {
+      "code": "EER_EPD2F_PE1_Y35NY_DPG",
+      "first": "2006-01-03",
+      "last": "2024-04-05",
+      "rows": 4530
+    },
+    "WTI_2": {
+      "code": "RCLC2",
+      "first": "2006-01-03",
+      "last": "2024-04-05",
+      "rows": 4587
+    },
+    "RBOB_2": {
+      "code": "EER_EPMRR_PE2_Y35NY_DPG",
+      "first": "2006-01-03",
+      "last": "2024-04-05",
+      "rows": 4560
+    },
+    "ULSD_2": {
+      "code": "EER_EPD2F_PE2_Y35NY_DPG",
+      "first": "2006-01-04",
+      "last": "2024-04-05",
+      "rows": 4536
+    },
+    "WTI_3": {
+      "code": "RCLC3",
+      "first": "2006-01-03",
+      "last": "2024-04-05",
+      "rows": 4586
+    },
+    "RBOB_3": {
+      "code": "EER_EPMRR_PE3_Y35NY_DPG",
+      "first": "2006-01-03",
+      "last": "2024-04-05",
+      "rows": 4566
+    },
+    "ULSD_3": {
+      "code": "EER_EPD2F_PE3_Y35NY_DPG",
+      "first": "2006-01-03",
+      "last": "2024-04-05",
+      "rows": 4555
+    },
+    "WTI_4": {
+      "code": "RCLC4",
+      "first": "2006-01-03",
+      "last": "2024-04-05",
+      "rows": 4586
+    },
+    "RBOB_4": {
+      "code": "EER_EPMRR_PE4_Y35NY_DPG",
+      "first": "2006-01-03",
+      "last": "2024-04-05",
+      "rows": 4571
+    },
+    "ULSD_4": {
+      "code": "EER_EPD2F_PE4_Y35NY_DPG",
+      "first": "2006-01-03",
+      "last": "2024-04-05",
+      "rows": 4548
+    }
+  },
+  "eia_spot": {
+    "WTI": {
+      "code": "RWTC",
+      "first": "2006-01-03",
+      "last": "2026-12-29",
+      "rows": 5185
+    },
+    "BRENT": {
+      "code": "RBRTE",
+      "first": "2006-01-03",
+      "last": "2026-12-29",
+      "rows": 5279
+    },
+    "GASOLINE_USGC": {
+      "code": "EER_EPMRU_PF4_RGC_DPG",
+      "first": "2006-01-03",
+      "last": "2026-12-29",
+      "rows": 5208
+    },
+    "GASOLINE_NYH": {
+      "code": "EER_EPMRU_PF4_Y35NY_DPG",
+      "first": "2006-01-03",
+      "last": "2026-12-29",
+      "rows": 5208
+    },
+    "ULSD_USGC": {
+      "code": "EER_EPD2DXL0_PF4_RGC_DPG",
+      "first": "2006-06-14",
+      "last": "2026-12-29",
+      "rows": 5152
+    },
+    "ULSD_NYH": {
+      "code": "EER_EPD2DXL0_PF4_Y35NY_DPG",
+      "first": "2006-06-14",
+      "last": "2026-12-29",
+      "rows": 5154
+    }
+  },
+  "yahoo_brent": {
+    "BRENT_FRONT": {
+      "code": "BZ=F",
+      "first": "2007-07-30",
+      "last": "2026-12-30",
+      "rows": 4835
+    },
+    "BRENT_2024-05": {
+      "code": "BZK24.NYM",
+      "error": "ValueError('no data returned')"
+    },
+    "BRENT_2024-06": {
+      "code": "BZM24.NYM",
+      "error": "ValueError('no data returned')"
+    },
+    "BRENT_2024-07": {
+      "code": "BZN24.NYM",
+      "error": "ValueError('no data returned')"
+    },
+    "BRENT_2024-08": {
+      "code": "BZQ24.NYM",
+      "error": "ValueError('no data returned')"
+    }
+  }
+}

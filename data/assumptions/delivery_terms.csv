@@ -1,0 +1,2 @@
+trade_id,pay_on,allowed_loss_pct,note
+T003,BILL_OF_LADING,0.5,INVENTED: pay for the loaded quantity less any loss above 0.5 percent

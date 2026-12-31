@@ -1,0 +1,3 @@
+commodity,location,usd_per_bbl,basis
+BRENT,US GULF,1.10,INVENTED: no free public source. Cargo delivered US Gulf over front-month Brent
+WTI,HOUSTON,1.60,INVENTED: no free public source. WTI delivered Houston over front-month WTI at Cushing

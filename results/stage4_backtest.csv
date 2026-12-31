@@ -1,0 +1,4 @@
+,days,breaches,expected,kupiec_p,back_to_back,independence_p,average_var
+historical,3541.0,45.0,35.4,0.1201,1.0,0.6037,220440.1455
+normal,3541.0,90.0,35.4,0.0,6.0,0.0345,162726.5135
+filtered,3541.0,36.0,35.4,0.9208,0.0,0.3897,188356.3704

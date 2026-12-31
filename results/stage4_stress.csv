@@ -1,0 +1,15 @@
+scenario,kind,book_today,if_T003_priced
+"2008 crash, one month",real,-653101.0,-16789622.0
+Hurricane Harvey 2017,real,428877.0,1052926.0
+"OPEC price war, one day",real,29233.0,-9560345.0
+WTI goes negative 2020,real,749002.0,-6816323.0
+Ukraine invasion 2022,real,834001.0,14236629.0
+"Sharp reversal, one day",real,-192971.0,-5642887.0
+All prices down 10%,invented,-54429.0,-4134929.0
+All prices up 10%,invented,54429.0,4134929.0
+Brent falls $3 against WTI,invented,-150000.0,-1650000.0
+"WTI rises $5, nothing else moves",invented,-404903.0,-404903.0
+"Products fall $10, crude unchanged",invented,-249352.0,-249352.0
+"Nearest month falls $5, rest unchanged",invented,-126332.0,-126332.0
+Gulf gasoline falls $8 against New York,invented,-197869.0,-197869.0
+Gulf Brent cargo premium falls $1,invented,-492446.0,-492446.0

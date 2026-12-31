@@ -1,0 +1,91 @@
+counterparty,date,expected,pfe95
+Bayou Refining,2024-03-08,88091.0,88091.0
+Bayou Refining,2024-03-15,117198.0,337429.0
+Bayou Refining,2024-03-22,148555.0,456659.0
+Bayou Refining,2024-04-01,157539.0,524380.0
+Bayou Refining,2024-04-05,180094.0,604569.0
+Bayou Refining,2024-04-12,216640.0,653692.0
+Bayou Refining,2024-04-19,255041.0,751229.0
+Bayou Refining,2024-04-26,305895.0,853315.0
+Bayou Refining,2024-05-03,3976779.0,4787248.0
+Bayou Refining,2024-05-10,3980879.0,4792184.0
+Bayou Refining,2024-05-17,3984987.0,4797129.0
+Bayou Refining,2024-05-24,0.0,0.0
+Bayou Refining,2024-05-31,0.0,0.0
+Bayou Refining,2024-06-07,0.0,0.0
+Bayou Refining,2024-06-14,0.0,0.0
+Bayou Refining,2024-06-21,0.0,0.0
+Bayou Refining,2024-06-28,0.0,0.0
+Bayou Refining,2024-07-05,0.0,0.0
+Harbor Fuels,2024-03-08,122580.0,122580.0
+Harbor Fuels,2024-03-15,188822.0,660210.0
+Harbor Fuels,2024-03-22,232399.0,864683.0
+Harbor Fuels,2024-04-01,323422.0,1066495.0
+Harbor Fuels,2024-04-05,355448.0,1225711.0
+Harbor Fuels,2024-04-12,380980.0,1301445.0
+Harbor Fuels,2024-04-19,407246.0,1431129.0
+Harbor Fuels,2024-04-26,431584.0,1489086.0
+Harbor Fuels,2024-05-03,5655818.0,5655818.0
+Harbor Fuels,2024-05-10,5661649.0,5661649.0
+Harbor Fuels,2024-05-17,5667492.0,5667492.0
+Harbor Fuels,2024-05-24,0.0,0.0
+Harbor Fuels,2024-05-31,0.0,0.0
+Harbor Fuels,2024-06-07,0.0,0.0
+Harbor Fuels,2024-06-14,0.0,0.0
+Harbor Fuels,2024-06-21,0.0,0.0
+Harbor Fuels,2024-06-28,0.0,0.0
+Harbor Fuels,2024-07-05,0.0,0.0
+North Sea Trading,2024-03-08,0.0,0.0
+North Sea Trading,2024-03-15,0.0,0.0
+North Sea Trading,2024-03-22,0.0,0.0
+North Sea Trading,2024-04-01,0.0,0.0
+North Sea Trading,2024-04-05,0.0,0.0
+North Sea Trading,2024-04-12,0.0,0.0
+North Sea Trading,2024-04-19,413212.0,1677842.0
+North Sea Trading,2024-04-26,978146.0,4157432.0
+North Sea Trading,2024-05-03,1136041.0,4994060.0
+North Sea Trading,2024-05-10,1407756.0,6187139.0
+North Sea Trading,2024-05-17,1671366.0,7415014.0
+North Sea Trading,2024-05-24,1922852.0,8524283.0
+North Sea Trading,2024-05-31,2125560.0,9622614.0
+North Sea Trading,2024-06-07,0.0,0.0
+North Sea Trading,2024-06-14,0.0,0.0
+North Sea Trading,2024-06-21,0.0,0.0
+North Sea Trading,2024-06-28,0.0,0.0
+North Sea Trading,2024-07-05,0.0,0.0
+Prairie Producers,2024-03-08,0.0,0.0
+Prairie Producers,2024-03-15,124573.0,567262.0
+Prairie Producers,2024-03-22,212543.0,967075.0
+Prairie Producers,2024-04-01,283284.0,1289737.0
+Prairie Producers,2024-04-05,328814.0,1422693.0
+Prairie Producers,2024-04-12,375883.0,1676174.0
+Prairie Producers,2024-04-19,426469.0,1879181.0
+Prairie Producers,2024-04-26,424027.0,1929444.0
+Prairie Producers,2024-05-03,454620.0,2078337.0
+Prairie Producers,2024-05-10,495979.0,2257700.0
+Prairie Producers,2024-05-17,532255.0,2405882.0
+Prairie Producers,2024-05-24,524071.0,2434057.0
+Prairie Producers,2024-05-31,560950.0,2707594.0
+Prairie Producers,2024-06-07,0.0,0.0
+Prairie Producers,2024-06-14,0.0,0.0
+Prairie Producers,2024-06-21,0.0,0.0
+Prairie Producers,2024-06-28,0.0,0.0
+Prairie Producers,2024-07-05,0.0,0.0
+Union Bank,2024-03-08,0.0,0.0
+Union Bank,2024-03-15,19026.0,103421.0
+Union Bank,2024-03-22,30783.0,151921.0
+Union Bank,2024-04-01,43005.0,208892.0
+Union Bank,2024-04-05,53738.0,258214.0
+Union Bank,2024-04-12,64721.0,296566.0
+Union Bank,2024-04-19,77366.0,367076.0
+Union Bank,2024-04-26,86518.0,395364.0
+Union Bank,2024-05-03,100304.0,456565.0
+Union Bank,2024-05-10,109437.0,477901.0
+Union Bank,2024-05-17,115519.0,496010.0
+Union Bank,2024-05-24,119404.0,517238.0
+Union Bank,2024-05-31,123267.0,553498.0
+Union Bank,2024-06-07,127639.0,577249.0
+Union Bank,2024-06-14,175252.0,680313.0
+Union Bank,2024-06-21,176348.0,674611.0
+Union Bank,2024-06-28,176651.0,676369.0
+Union Bank,2024-07-05,176834.0,677067.0
